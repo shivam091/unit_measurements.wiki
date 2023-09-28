@@ -2,7 +2,7 @@ As there are lots of units bundled with `unit_measurements`, we recommend you to
 bundled units before converting your measurements.
 
 **Notes:**
-1. Unit names suffixed with `*` support all [SI prefixes](README.md#si-units-support).
+1. Unit names suffixed with `*` support all [SI prefixes](SI Prefixes).
 
 ## 1. Length/Distance
 
