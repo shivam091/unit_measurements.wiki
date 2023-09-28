@@ -1,5 +1,3 @@
-## Installation
-
 If using bundler, first add this line to your application's Gemfile:
 
 ```ruby
